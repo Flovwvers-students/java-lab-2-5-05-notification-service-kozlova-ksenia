@@ -21,8 +21,8 @@ public class NotificationService {
 
                 try {
                     channel.send(user, message);
-                } catch (NotificationDeliveryException e) {
-                    System.out.printf("Ошибка доставки: [%s] для %s — %s%n", channelId, user.getName(), e.getMessage());
+                } catch (NotificationDeliveryException deliveryError) {
+                    System.out.printf("Ошибка доставки: [%s] для %s — %s%n", channelId, user.getName(), deliveryError.getMessage());
                 }
             }
         }
