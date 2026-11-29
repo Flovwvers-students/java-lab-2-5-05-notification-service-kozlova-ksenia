@@ -23,6 +23,6 @@
 ## Сборка и запуск из корня проекта
 Для компиляции всех файлов из пакета `src/com/example/notifications` в папку `out` (команда выполняется из корня проекта):
 ```bash
-
-
 javac -d out src/com/example/notifications/*.java
+java -cp out com.example.notifications.Main
+```
